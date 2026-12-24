@@ -1,0 +1,653 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Software Development Projects | Raqib Khan</title>
+
+<meta name="description"
+      content="Explore software development projects by Raqib Khan, including Employee Tracking System, Smart Exam Portal, Kisan Mitra AI and RentPe.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="icon"
+      type="image/svg+xml"
+      href="assets/image/favicon.svg">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+   
+<!-- ================= NAVBAR ================= -->
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <a href="index.html" class="brand">
+            Raqib's <span>Portfolio</span>
+        </a>
+
+        <!-- Menu Container -->
+
+        <div class="menu-region" id="menuRegion">
+
+            <!-- Hamburger Button -->
+
+            <button id="menuBtn"
+                    class="menu-btn"
+                    type="button"
+                    aria-label="Open Menu"
+                    aria-expanded="false"
+                    aria-controls="menuOverlay">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <!-- Floating Glass Menu -->
+
+            <div id="menuOverlay"
+                 class="menu-overlay"
+                 aria-hidden="true"
+                 inert>
+
+                <div class="glass-menu">
+
+                    <nav class="menu-links"
+                         aria-label="Main Navigation">
+
+                        <!-- Home -->
+
+                        <a href="index.html">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 10L12 3L21 10V21H3Z"/>
+                                <path d="M9 21V13H15V21"/>
+                            </svg>
+
+                            <span>Home</span>
+
+                        </a>
+
+                        <!-- About -->
+
+                        <a href="about.html">
+
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="7" r="4"/>
+                                <path d="M4 21V19A8 8 0 0 1 20 19V21"/>
+                            </svg>
+
+                            <span>About Me</span>
+
+                        </a>
+
+                        <!-- Skills -->
+
+                        <a href="skills.html">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M8 6L2 12L8 18"/>
+                                <path d="M16 6L22 12L16 18"/>
+                                <path d="M14 3L10 21"/>
+                            </svg>
+
+                            <span>Skills</span>
+
+                        </a>
+
+                        <!-- Projects -->
+
+                        <a href="projects.html">
+
+                            <svg viewBox="0 0 24 24">
+                                <path d="M3 5H9L12 8H21V20H3Z"/>
+                            </svg>
+
+                            <span>Projects</span>
+
+                        </a>
+
+                        <!-- Certifications -->
+
+                        <a href="certificates.html">
+
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="9" r="6"/>
+                                <path d="M8 14L6 22L12 19L18 22L16 14"/>
+                            </svg>
+
+                            <span>Certifications</span>
+
+                        </a>
+
+                        <!-- Contact -->
+
+                        <a href="contact.html">
+
+                            <svg viewBox="0 0 24 24">
+                                <rect x="3" y="5"
+                                      width="18" height="14"
+                                      rx="2"/>
+                                <path d="M3 7L12 13L21 7"/>
+                            </svg>
+
+                            <span>Contact</span>
+
+                        </a>
+
+                    </nav>
+
+                    <!-- Theme Button -->
+
+                    <div class="theme-section">
+
+                        <button id="themeBtn" type="button">
+
+                            <span id="themeIcon">☾</span>
+
+                            <span id="themeText">
+                                Dark Mode
+                            </span>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+  
+    <!-- ================= MAIN CONTENT ================= -->
+
+  
+<main class="main-content">
+
+    <section class="projects-section portfolio-projects">
+
+        <!-- Page Heading -->
+
+        <div class="page-heading">
+
+            <h1>My Projects<span>.</span></h1>
+
+            <p>
+                Exploring ideas and building
+                real-world digital solutions.
+            </p>
+
+        </div>
+
+
+        <!-- Project Filters -->
+
+        <div class="project-filters"
+             role="group"
+             aria-label="Project Categories">
+
+            <button class="project-filter-btn active"
+                    data-project-filter="all"
+                    aria-pressed="true">
+                All Projects
+            </button>
+
+            <button class="project-filter-btn"
+                    data-project-filter="web"
+                    aria-pressed="false">
+                Web Applications
+            </button>
+
+            <button class="project-filter-btn"
+                    data-project-filter="mobile"
+                    aria-pressed="false">
+                Mobile Apps
+            </button>
+
+            <button class="project-filter-btn"
+                    data-project-filter="ai"
+                    aria-pressed="false">
+                AI Projects
+            </button>
+
+        </div>
+
+
+        <!-- Projects Grid -->
+
+        <div class="projects-grid">
+
+
+            <!-- PROJECT 1: EMPLOYEE TRACKING SYSTEM -->
+
+            <article class="project-card featured-project"
+         data-category="web"
+          data-gallery="assets/employee-tracking/Screenshot 2026-12-24 232420.png,
+          assets/employee-tracking/Screenshot 2026-12-24 232500.png,
+          assets/employee-tracking/Screenshot 2026-12-24 232544.png,
+          assets/employee-tracking/Screenshot 2026-12-24 232930.png">
+         
+
+
+                <div class="project-cover">
+
+                    <span class="project-placeholder">
+                        Employee Tracking System
+                    </span>
+
+                    <img src="assets/employee-tracking/Screenshot 2026-12-24 232420.png"
+                         alt="Employee Tracking System Dashboard"
+                         loading="lazy">
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="featured-label">
+                        Featured Project
+                    </span>
+
+                    <span class="project-category">
+                        Web Application
+                    </span>
+
+                    <h2>Employee Tracking System</h2>
+
+                    <p>
+                        A GPS-based employee tracking and
+                        pharmaceutical sales management system
+                        with attendance, doctor visits,
+                        reporting and administration.
+                    </p>
+
+                    <div class="project-tech">
+
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>PostgreSQL</span>
+                        <span>JavaScript</span>
+
+                    </div>
+
+                    <ul class="project-features" hidden>
+
+                        <li>GPS-based employee attendance</li>
+                        <li>Doctor and chemist visit management</li>
+                        <li>Employee live tracking</li>
+                        <li>Sales and payment management</li>
+                        <li>Leave and expense management</li>
+                        <li>Admin analytics dashboard</li>
+                        <li>Tour planning and reporting</li>
+
+                    </ul>
+
+                    <div class="project-actions">
+
+                        <button class="primary-btn project-details-btn"
+                                type="button">
+
+                            View Project Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 2: KISAN MITRA AI -->
+
+            <article class="project-card"
+                     data-category="mobile ai"
+                     data-gallery="assets/projects/kisan-mitra.jpg">
+
+                <div class="project-cover">
+
+                    <span class="project-placeholder">
+                        Kisan Mitra AI
+                    </span>
+
+                    <img src="assets/projects/kisan-mitra.jpg"
+                         alt="Kisan Mitra AI Application"
+                         loading="lazy">
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        AI Mobile Application
+                    </span>
+
+                    <h2>Kisan Mitra AI</h2>
+
+                    <p>
+                        An AI-powered mobile assistant for
+                        farmers, designed to provide agricultural
+                        guidance through Hindi and English
+                        voice and text interactions.
+                    </p>
+
+                    <div class="project-tech">
+
+                        <span>Flutter</span>
+                        <span>Dart</span>
+                        <span>Spring Boot</span>
+                        <span>Gemini AI</span>
+
+                    </div>
+
+                    <ul class="project-features" hidden>
+
+                        <li>AI-powered farmer assistant</li>
+                        <li>Hindi and English support</li>
+                        <li>Voice-to-text functionality</li>
+                        <li>Spring Boot REST API integration</li>
+                        <li>Weather and crop guidance planned</li>
+                        <li>Currently in development</li>
+
+                    </ul>
+
+                    <div class="project-actions">
+
+                        <button class="secondary-btn project-details-btn"
+                                type="button">
+
+                            View Project Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 3: SMART EXAM PORTAL -->
+
+            <article class="project-card"
+                     data-category="web"
+                     data-gallery="assets/projects/smart-exam.jpg">
+
+                <div class="project-cover">
+
+                    <span class="project-placeholder">
+                        Smart Exam Portal
+                    </span>
+
+                    <img src="assets/projects/smart-exam.jpg"
+                         alt="Smart Exam Portal"
+                         loading="lazy">
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        Web Application
+                    </span>
+
+                    <h2>Smart Exam Portal</h2>
+
+                    <p>
+                        An online examination platform
+                        with student registration, secure
+                        login, timed examinations and
+                        automated result generation.
+                    </p>
+
+                    <div class="project-tech">
+
+                        <span>Java</span>
+                        <span>JSP</span>
+                        <span>Servlet</span>
+                        <span>MySQL</span>
+
+                    </div>
+
+                    <ul class="project-features" hidden>
+
+                        <li>Admin and student modules</li>
+                        <li>Student registration and login</li>
+                        <li>Multiple-choice examinations</li>
+                        <li>30-minute examination timer</li>
+                        <li>Duplicate attempt prevention</li>
+                        <li>Automated result generation</li>
+
+                    </ul>
+
+                    <div class="project-actions">
+
+                        <button class="secondary-btn project-details-btn"
+                                type="button">
+
+                            View Project Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- PROJECT 4: RENTPE -->
+
+            <article class="project-card"
+                     data-category="mobile"
+                     data-gallery="assets/projects/rentpe.jpg">
+
+                <div class="project-cover">
+
+                    <span class="project-placeholder">
+                        RentPe App
+                    </span>
+
+                    <img src="assets/projects/rentpe.jpg"
+                         alt="RentPe Application"
+                         loading="lazy">
+
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-category">
+                        Mobile Application
+                    </span>
+
+                    <h2>RentPe App</h2>
+
+                    <p>
+                        A mobile-based rental marketplace
+                        where users can browse products
+                        and create, edit or manage
+                        their rental advertisements.
+                    </p>
+
+                    <div class="project-tech">
+
+                        <span>Flutter</span>
+                        <span>Dart</span>
+                        <span>Spring Boot</span>
+                        <span>REST API</span>
+
+                    </div>
+
+                    <ul class="project-features" hidden>
+
+                        <li>User login and registration</li>
+                        <li>Product rental listings</li>
+                        <li>Image-based product advertisements</li>
+                        <li>My Ads management</li>
+                        <li>Edit and delete functionality</li>
+                        <li>Backend REST API integration</li>
+
+                    </ul>
+
+                    <div class="project-actions">
+
+                        <button class="secondary-btn project-details-btn"
+                                type="button">
+
+                            View Project Details
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROJECT DETAILS POPUP ================= -->
+
+    <dialog id="projectModal"
+            class="project-modal"
+            aria-labelledby="modalTitle">
+
+        <div class="modal-header">
+
+            <h2 id="modalTitle"></h2>
+
+            <form method="dialog">
+
+                <button class="modal-close"
+                        aria-label="Close Project Details">
+                    &times;
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <div class="modal-body">
+
+            <!-- Screenshot Gallery -->
+
+            <div class="modal-image-container">
+
+                <p id="modalImagePlaceholder">
+                    Project screenshot coming soon
+                </p>
+
+                <img id="modalImage"
+                     alt="Project Screenshot"
+                     hidden>
+
+            </div>
+
+            <div id="galleryControls"
+                 class="gallery-controls"
+                 hidden>
+
+                <button id="prevProjectImage"
+                        type="button">
+                    Previous
+                </button>
+
+                <span id="galleryCounter"></span>
+
+                <button id="nextProjectImage"
+                        type="button">
+                    Next
+                </button>
+
+            </div>
+
+
+            <!-- Project Description -->
+
+            <div class="modal-description">
+
+                <h3>About The Project</h3>
+
+                <p id="modalDescription"></p>
+
+            </div>
+
+
+            <!-- Technologies -->
+
+            <div class="modal-technologies">
+
+                <h3>Technologies Used</h3>
+
+                <div id="modalTech"
+                     class="project-tech"></div>
+
+            </div>
+
+
+            <!-- Features -->
+
+            <div class="modal-features">
+
+                <h3>Key Features</h3>
+
+                <ul id="modalFeatures"></ul>
+
+            </div>
+
+        </div>
+
+    </dialog>
+
+</main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <h3>Raqib's Portfolio</h3>
+
+        <p>Designed & Developed by Raqib Khan</p>
+
+        <p>&copy; 2026 All Rights Reserved.</p>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
